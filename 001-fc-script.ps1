@@ -25,7 +25,7 @@ $original = Import-Csv "C:\Projects\df-mod2-forensic-copy\evidence-hashes\Eviden
     Select-Object @{Name='Name';Expression={[System.IO.Path]::GetFileName($_.Path)}}, Hash |
     Sort-Object Name
 
-$copy = Import-Csv "C:\Projects\df-mod2-forensic-copy\evidence-hashes\Evidence-Copy-Hashes.csv" |
+$copy = Import-Csv "C:\Projects\df-mod2-forensic-copy\evidence-hashes\Evidence-COPY-Hashes.csv" |
     Select-Object @{Name='Name';Expression={[System.IO.Path]::GetFileName($_.Path)}}, Hash |
     Sort-Object Name
 
