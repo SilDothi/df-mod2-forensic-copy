@@ -1,6 +1,3 @@
-Below is a paste-ready `README.md` draft you can copy into your repo and then replace the hash placeholder sections with your actual CSV output values.
-
-````markdown
 # Darek Mason  
 ## P2 Make Forensic Copies
 
